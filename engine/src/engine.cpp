@@ -41,6 +41,9 @@ void Engine::update()
         ImGui::NewFrame();
 
         // Window
+        ImGui::SetNextWindowPos(ImVec2(20, 20), ImGuiCond_Always);
+        ImGui::SetNextWindowSize(ImVec2(400, 400));
+
         ImGui::Begin("Debug");
 
         // Content
